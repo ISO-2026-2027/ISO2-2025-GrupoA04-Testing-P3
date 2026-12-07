@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns="http://www.w3.org/1999/xhtml" lang="es"><head><meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/><link rel="stylesheet" href="../jacoco-resources/report.css" type="text/css"/><link rel="shortcut icon" href="../jacoco-resources/report.gif" type="image/gif"/><title>GreenhouseApp.java</title><link rel="stylesheet" href="../jacoco-resources/prettify.css" type="text/css"/><script type="text/javascript" src="../jacoco-resources/prettify.js"></script></head><body onload="window['PR_TAB_WIDTH']=4;prettyPrint()"><div class="breadcrumb" id="breadcrumb"><span class="info"><a href="../jacoco-sessions.html" class="el_session">Sessions</a></span><a href="../index.html" class="el_report">Project_3_Source</a> &gt; <a href="index.source.html" class="el_package">es.uclm.iso2.greenhouse</a> &gt; <span class="el_source">GreenhouseApp.java</span></div><h1>GreenhouseApp.java</h1><pre class="source lang-java linenums">package es.uclm.iso2.greenhouse;
+
+import java.time.LocalTime;
+import java.time.format.DateTimeFormatter;
+import java.time.format.DateTimeParseException;
+import java.time.format.ResolverStyle;
+import java.util.Locale;
+import java.util.Scanner;
+
+/**
+ * Console interface. It does not contain irrigation business rules.
+ */
+public final class GreenhouseApp {
+<span class="fc" id="L14">    private static final DateTimeFormatter FORMATTER =</span>
+<span class="fc" id="L15">            DateTimeFormatter.ofPattern(&quot;HH:mm&quot;)</span>
+<span class="fc" id="L16">                    .withResolverStyle(ResolverStyle.STRICT);</span>
+
+    private GreenhouseApp() {
+        // Utility class: no instances required.
+    }
+
+    public static void main(String[] args) {
+<span class="fc" id="L23">        try (Scanner scanner = new Scanner(System.in)) {</span>
+            try {
+<span class="fc" id="L25">                System.out.println(&quot;=== Greenhouse irrigation advisor ===&quot;);</span>
+<span class="fc" id="L26">                System.out.print(&quot;Soil moisture (%): &quot;);</span>
+<span class="fc" id="L27">                double moisture = Double.parseDouble(scanner.nextLine().trim());</span>
+
+<span class="fc" id="L29">                System.out.print(&quot;Temperature (°C): &quot;);</span>
+<span class="fc" id="L30">                double temperature = Double.parseDouble(scanner.nextLine().trim());</span>
+
+<span class="fc" id="L32">                System.out.print(&quot;Rain forecast in the next 24 hours (yes/no): &quot;);</span>
+<span class="fc" id="L33">                boolean rain = parseYesNo(scanner.nextLine());</span>
+
+<span class="fc" id="L35">                System.out.print(&quot;Current time (HH:mm): &quot;);</span>
+<span class="fc" id="L36">                LocalTime time = LocalTime.parse(scanner.nextLine().trim(), FORMATTER);</span>
+
+<span class="fc" id="L38">                GreenhouseConditions conditions = new GreenhouseConditions(moisture, temperature, rain, time);</span>
+<span class="fc" id="L39">                IrrigationAdvisor advisor = new IrrigationAdvisor();</span>
+<span class="fc" id="L40">                IrrigationRecommendation recommendation = advisor.recommend(conditions);</span>
+
+<span class="fc" id="L42">                System.out.println(&quot;Recommendation: &quot; + recommendation.getLabel());</span>
+<span class="fc" id="L43">            } catch (NumberFormatException exception) {</span>
+<span class="fc" id="L44">                System.out.println(&quot;Error: moisture and temperature must be numbers (use '.' for decimals).&quot;);</span>
+<span class="fc" id="L45">            } catch (DateTimeParseException exception) {</span>
+<span class="fc" id="L46">                System.out.println(&quot;Error: invalid time format. Use HH:mm.&quot;);</span>
+<span class="fc" id="L47">            } catch (IllegalArgumentException | NullPointerException exception) {</span>
+<span class="fc" id="L48">                System.out.println(&quot;Error: &quot; + exception.getMessage());</span>
+<span class="fc" id="L49">            }</span>
+        }
+<span class="fc" id="L51">    }</span>
+
+    private static boolean parseYesNo(String answer) {
+<span class="fc" id="L54">        String value = answer.trim().toLowerCase(Locale.ROOT);</span>
+<span class="fc bfc" id="L55" title="All 2 branches covered.">        if (value.equals(&quot;yes&quot;)) {</span>
+<span class="fc" id="L56">            return true;</span>
+        }
+<span class="fc bfc" id="L58" title="All 2 branches covered.">        if (value.equals(&quot;no&quot;)) {</span>
+<span class="fc" id="L59">            return false;</span>
+        }
+<span class="fc" id="L61">        throw new IllegalArgumentException(&quot;Rain forecast must be 'yes' or 'no'&quot;);</span>
+    }
+}
+</pre><div class="footer"><span class="right">Created with <a href="http://www.jacoco.org/jacoco">JaCoCo</a> 0.8.15.202606040825</span></div></body></html>

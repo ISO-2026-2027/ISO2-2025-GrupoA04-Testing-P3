@@ -55,7 +55,59 @@ Current time (HH:mm): 10:30
 Recommendation: Heavy Watering
 ```
 
-## Preparing for the testing stage
-`pom.xml` already includes JUnit Jupiter (test scope), the Surefire plugin and the JaCoCo plugin.
-The folder `src/test/java` is empty, so **no Surefire or JaCoCo reports have been generated yet**.
-Once the tests are added, `mvn clean verify` creates `target/surefire-reports/` and `target/site/jacoco/index.html`.
+## Testing stage (Step 3)
+
+Implemented by pair **P2** on the `hotfix` branch (branched from `develop`), from the test design
+of pair **P1** in `docs/ISO2-2025-GrupoA04-Testing-P3.pdf` (see also
+`docs/P3-pruebas-a-mano.txt`).
+
+### Test suite
+
+| Test class | Executions | Content |
+|---|---|---|
+| `IrrigationAdvisorTest` | 105 | 72 pairwise rows (P01–P72), 32 manual rows (M01–M34 without M13 and M24, already covered by P68 and P48) and the null input of the advisor. |
+| `GreenhouseConditionsTest` | 12 | Constructor validations (NaN, infinities, moisture out of range, null time) and the getters. |
+| `GreenhouseAppTest` | 10 | Console sessions C01–C10: valid recommendation, `YES` with spaces, invalid rain answer, invalid times, non numeric values and out of range moisture. |
+| **Total** | **127** | All of them pass. |
+
+The 127 executions match the count of the test design: 104 recommendations + 1 null input +
+12 constructor/getter checks + 10 console checks.
+
+### Coverage
+
+`mvn clean verify` runs the tests, generates the reports and fails the build if the line coverage
+of the bundle drops below 80 % (`jacoco:check`), as required by the assignment (ET.02.00, step 3).
+
+| Class | Instructions | Branches | Lines |
+|---|---|---|---|
+| `GreenhouseApp` | 107/107 | 4/4 | 31/31 |
+| `IrrigationAdvisor` | 88/88 | 24/24 | 21/21 |
+| `GreenhouseConditions` | 54/54 | 8/8 | 14/14 |
+| `IrrigationRecommendation` | 63/63 | – | 12/12 |
+| **Total** | **312/312 (100 %)** | **36/36 (100 %)** | **78/78 (100 %)** |
+
+The decision coverage and the MC/DC independence pairs of section 9 of the test design are
+implemented in `IrrigationAdvisorTest` with the rows M01–M34.
+
+### Reports
+
+The generated reports are committed as evidence in `docs/reports/`:
+
+- `docs/reports/surefire/` – Surefire summaries (`*.txt`) and JUnit XML reports (`*.xml`).
+- `docs/reports/jacoco/index.html` – JaCoCo HTML report (open `index.html` in a browser);
+  `docs/reports/jacoco/jacoco.csv` has the coverage of every class.
+
+### Running the tests
+
+```
+mvn clean verify
+```
+
+The build needs a JDK 26 or later, because `pom.xml` sets `maven.compiler.release` to 26.
+With an older JDK the same sources can be verified overriding the property, without touching the
+`pom.xml`:
+
+```
+mvn clean verify -Dmaven.compiler.release=25
+```
+
