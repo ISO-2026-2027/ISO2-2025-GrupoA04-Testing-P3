@@ -14,7 +14,7 @@
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     </properties>
 
-    <!-- Prepared for the testing stage: no test classes exist yet -->
+    <!-- Test dependencies: JUnit Jupiter (test classes in src/test/java) -->
     <dependencies>
         <dependency>
             <groupId>org.junit.jupiter</groupId>

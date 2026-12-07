@@ -102,7 +102,7 @@ class GreenhouseConditionsTest {
         assertDoesNotThrow(() -> new GreenhouseConditions(19, 26, false, VALID_TIME));
     }
 
-    // --- Time validation: requireNonNull(hora) ---
+    // --- Time validation: requireNonNull(currentTime) ---
 
     @Test
     @DisplayName("A null time is rejected")
