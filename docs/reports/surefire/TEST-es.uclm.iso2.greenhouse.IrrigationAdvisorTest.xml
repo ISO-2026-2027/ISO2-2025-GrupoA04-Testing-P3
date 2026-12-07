@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.45" tests="105" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="25"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="C:\Users\pablo\ISO2-2025-GrupoA04-Testing-P3\target\test-classes;C:\Users\pablo\ISO2-2025-GrupoA04-Testing-P3\target\classes;C:\Users\pablo\.m2\repository\org\junit\jupiter\junit-jupiter\5.13.4\junit-jupiter-5.13.4.jar;C:\Users\pablo\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.13.4\junit-jupiter-api-5.13.4.jar;C:\Users\pablo\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\pablo\.m2\repository\org\junit\platform\junit-platform-commons\1.13.4\junit-platform-commons-1.13.4.jar;C:\Users\pablo\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\pablo\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.13.4\junit-jupiter-params-5.13.4.jar;C:\Users\pablo\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.13.4\junit-jupiter-engine-5.13.4.jar;C:\Users\pablo\.m2\repository\org\junit\platform\junit-platform-engine\1.13.4\junit-platform-engine-1.13.4.jar;"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://java.oracle.com/"/>
+    <property name="user.timezone" value="Europe/Madrid"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="25"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="ES"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-25\bin"/>
+    <property name="sun.java.command" value="C:\Users\pablo\AppData\Local\Temp\surefire11817687688036865515\surefirebooter-20261207185740636_3.jar C:\Users\pablo\AppData\Local\Temp\surefire11817687688036865515 2026-12-07T18-57-40_284-jvmRun1 surefire-20261207185740636_1tmp surefire_0-20261207185740636_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="C:\Users\pablo\ISO2-2025-GrupoA04-Testing-P3\target\test-classes;C:\Users\pablo\ISO2-2025-GrupoA04-Testing-P3\target\classes;C:\Users\pablo\.m2\repository\org\junit\jupiter\junit-jupiter\5.13.4\junit-jupiter-5.13.4.jar;C:\Users\pablo\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.13.4\junit-jupiter-api-5.13.4.jar;C:\Users\pablo\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\pablo\.m2\repository\org\junit\platform\junit-platform-commons\1.13.4\junit-platform-commons-1.13.4.jar;C:\Users\pablo\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\pablo\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.13.4\junit-jupiter-params-5.13.4.jar;C:\Users\pablo\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.13.4\junit-jupiter-engine-5.13.4.jar;C:\Users\pablo\.m2\repository\org\junit\platform\junit-platform-engine\1.13.4\junit-platform-engine-1.13.4.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\pablo"/>
+    <property name="user.language" value="es"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2025-09-16"/>
+    <property name="java.home" value="C:\Program Files\Java\jdk-25"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="C:\Users\pablo\ISO2-2025-GrupoA04-Testing-P3"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\pablo\AppData\Local\Temp\surefire11817687688036865515\surefirebooter-20261207185740636_3.jar"/>
+    <property name="maven.compiler.release" value="25"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="25+37-LTS-3491"/>
+    <property name="user.name" value="pablo"/>
+    <property name="stdout.encoding" value="Cp1252"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+    <property name="localRepository" value="C:\Users\pablo\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="C:\Users\pablo\AppData\Local\Temp\"/>
+    <property name="java.version" value="25"/>
+    <property name="user.dir" value="C:\Users\pablo\ISO2-2025-GrupoA04-Testing-P3"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Java\jdk-25\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\windows\system32;C:\windows;C:\windows\System32\Wbem;C:\windows\System32\WindowsPowerShell\v1.0\;C:\windows\System32\OpenSSH\;C:\Program Files\MATLAB\R2024b\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\swipl\bin;C:\ProgramData\chocolatey\bin;C:\ProgramData\chocolatey\lib\maven\apache-maven-3.9.16\bin;C:\Program Files\apache-maven-3.9.16;C:\Program Files\dotnet\;C:\Program Files\Git\cmd;C:\Program Files\nodejs\;C:\Program Files\GitHub CLI\;C:\Users\pablo\AppData\Local\Programs\Python\Python313\Scripts\;C:\Users\pablo\AppData\Local\Programs\Python\Python313\;C:\Users\pablo\AppData\Local\Programs\Python\Launcher\;C:\Users\pablo\AppData\Local\Microsoft\WindowsApps;C:\Users\pablo\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\pablo\.dotnet\tools;C:\Users\pablo\AppData\Local\Programs\Antigravity IDE\bin;C:\Users\pablo\AppData\Local\Programs\Ollama;C:\Users\pablo\AppData\Roaming\npm;C:\Users\pablo\AppData\Local\GitHubDesktop\bin;C:\Users\pablo\.cache\opencode\bin\ripgrep\16.0.0-a140ac0ec5346e6a;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="Cp1252"/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="java.vm.version" value="25+37-LTS-3491"/>
+    <property name="stdin.encoding" value="Cp1252"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="69.0"/>
+  </properties>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[1]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.061"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[2]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.001"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[3]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.003"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[4]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.001"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[5]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.003"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[6]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.001"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[7]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.002"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[8]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.001"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[9]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.001"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[10]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.003"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[11]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.001"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[12]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.001"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[13]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.002"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[14]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.002"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[15]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.002"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[16]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.001"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[17]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.003"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[18]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.001"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[19]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.0"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[20]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.001"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[21]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.001"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[22]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.001"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[23]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.001"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[24]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.0"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[25]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.0"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[26]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.001"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[27]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.001"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[28]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.002"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[29]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.002"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[30]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.002"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[31]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.003"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[32]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.001"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[33]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.0"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[34]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.0"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[35]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.0"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[36]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.0"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[37]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.0"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[38]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.001"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[39]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.001"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[40]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.001"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[41]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.0"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[42]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.0"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[43]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.001"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[44]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.002"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[45]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.001"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[46]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.003"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[47]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.001"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[48]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.001"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[49]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.001"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[50]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.001"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[51]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.002"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[52]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.001"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[53]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.001"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[54]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.001"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[55]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.001"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[56]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.001"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[57]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.002"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[58]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.001"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[59]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.0"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[60]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.001"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[61]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.001"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[62]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.0"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[63]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.0"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[64]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.002"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[65]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.001"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[66]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.002"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[67]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.001"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[68]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.001"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[69]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.001"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[70]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.001"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[71]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.001"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[72]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.001"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[73]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.001"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[74]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.001"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[75]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.001"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[76]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.0"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[77]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.0"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[78]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.001"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[79]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.001"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[80]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.0"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[81]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.002"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[82]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.001"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[83]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.001"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[84]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.001"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[85]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.002"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[86]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.0"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[87]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.001"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[88]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.001"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[89]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.001"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[90]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.001"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[91]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.002"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[92]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.002"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[93]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.001"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[94]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.0"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[95]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.0"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[96]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.0"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[97]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.001"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[98]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.001"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[99]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.002"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[100]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.002"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[101]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.001"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[102]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.002"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[103]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.001"/>
+  <testcase name="recommendsTheExpectedAction(String, double, double, boolean, String, IrrigationRecommendation)[104]" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.001"/>
+  <testcase name="nullConditionsThrowNullPointerException" classname="es.uclm.iso2.greenhouse.IrrigationAdvisorTest" time="0.003"/>
+</testsuite>

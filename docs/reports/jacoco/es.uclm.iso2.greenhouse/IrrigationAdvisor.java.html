@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns="http://www.w3.org/1999/xhtml" lang="es"><head><meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/><link rel="stylesheet" href="../jacoco-resources/report.css" type="text/css"/><link rel="shortcut icon" href="../jacoco-resources/report.gif" type="image/gif"/><title>IrrigationAdvisor.java</title><link rel="stylesheet" href="../jacoco-resources/prettify.css" type="text/css"/><script type="text/javascript" src="../jacoco-resources/prettify.js"></script></head><body onload="window['PR_TAB_WIDTH']=4;prettyPrint()"><div class="breadcrumb" id="breadcrumb"><span class="info"><a href="../jacoco-sessions.html" class="el_session">Sessions</a></span><a href="../index.html" class="el_report">Project_3_Source</a> &gt; <a href="index.source.html" class="el_package">es.uclm.iso2.greenhouse</a> &gt; <span class="el_source">IrrigationAdvisor.java</span></div><h1>IrrigationAdvisor.java</h1><pre class="source lang-java linenums">package es.uclm.iso2.greenhouse;
+
+import java.time.LocalTime;
+import java.util.Objects;
+
+/**
+ * Decides the irrigation recommendation for some greenhouse conditions.
+ *
+ * Assumptions:
+ * - Rules are checked in this order (first match wins):
+ *   1. Emergency Drainage, 2. Do Not Water, 3. standard watering
+ *   (Heavy/Light, postponed or Critical during peak hours), 4. No Action.
+ * - Heavy Watering: moisture below 20 %. Light Watering: 20 % to 40 %, both included.
+ * - Peak solar hours start at 12:00 (included) and end at 16:00 (not included).
+ * - Critical Watering only replaces a standard watering cycle during peak hours,
+ *   so the rain restriction has priority over it.
+ */
+<span class="fc" id="L18">public final class IrrigationAdvisor {</span>
+    private static final double HEAVY_WATERING_MOISTURE = 20.0;
+    private static final double LIGHT_WATERING_MAX_MOISTURE = 40.0;
+    private static final double RAIN_MOISTURE_LIMIT = 40.0;
+    private static final double DRAINAGE_MOISTURE = 60.0;
+    private static final double CRITICAL_MOISTURE = 10.0;
+    private static final double HOT_TEMPERATURE = 25.0;
+    private static final double FREEZING_TEMPERATURE = 5.0;
+<span class="fc" id="L26">    private static final LocalTime PEAK_START = LocalTime.of(12, 0);</span>
+<span class="fc" id="L27">    private static final LocalTime PEAK_END = LocalTime.of(16, 0);</span>
+
+    public IrrigationRecommendation recommend(GreenhouseConditions conditions) {
+<span class="fc" id="L30">        Objects.requireNonNull(conditions, &quot;Greenhouse conditions cannot be null&quot;);</span>
+
+<span class="fc" id="L32">        double moisture = conditions.getSoilMoisture();</span>
+<span class="fc" id="L33">        double temperature = conditions.getTemperature();</span>
+<span class="fc" id="L34">        boolean rain = conditions.isRainForecast();</span>
+
+        // Rule 4: waterlogged soil and freezing temperature
+<span class="fc bfc" id="L37" title="All 4 branches covered.">        if (moisture &gt; DRAINAGE_MOISTURE &amp;&amp; temperature &lt; FREEZING_TEMPERATURE) {</span>
+<span class="fc" id="L38">            return IrrigationRecommendation.EMERGENCY_DRAINAGE;</span>
+        }
+
+        // Rule 3: dry soil but rain is coming
+<span class="fc bfc" id="L42" title="All 4 branches covered.">        if (moisture &lt; RAIN_MOISTURE_LIMIT &amp;&amp; rain) {</span>
+<span class="fc" id="L43">            return IrrigationRecommendation.DO_NOT_WATER;</span>
+        }
+
+        // Rules 1 and 2: standard watering (hot, no rain, moisture up to 40 %)
+<span class="fc bfc" id="L47" title="All 6 branches covered.">        if (temperature &gt; HOT_TEMPERATURE &amp;&amp; !rain &amp;&amp; moisture &lt;= LIGHT_WATERING_MAX_MOISTURE) {</span>
+            // Rule 5: peak solar hours
+<span class="fc bfc" id="L49" title="All 2 branches covered.">            if (isPeakHour(conditions.getCurrentTime())) {</span>
+<span class="fc bfc" id="L50" title="All 2 branches covered.">                return moisture &lt; CRITICAL_MOISTURE</span>
+<span class="fc" id="L51">                        ? IrrigationRecommendation.CRITICAL_WATERING</span>
+<span class="fc" id="L52">                        : IrrigationRecommendation.POSTPONE_WATERING;</span>
+            }
+<span class="fc bfc" id="L54" title="All 2 branches covered.">            return moisture &lt; HEAVY_WATERING_MOISTURE</span>
+<span class="fc" id="L55">                    ? IrrigationRecommendation.HEAVY_WATERING</span>
+<span class="fc" id="L56">                    : IrrigationRecommendation.LIGHT_WATERING;</span>
+        }
+
+<span class="fc" id="L59">        return IrrigationRecommendation.NO_ACTION;</span>
+    }
+
+    private boolean isPeakHour(LocalTime time) {
+<span class="fc bfc" id="L63" title="All 4 branches covered.">        return !time.isBefore(PEAK_START) &amp;&amp; time.isBefore(PEAK_END);</span>
+    }
+}
+</pre><div class="footer"><span class="right">Created with <a href="http://www.jacoco.org/jacoco">JaCoCo</a> 0.8.15.202606040825</span></div></body></html>
